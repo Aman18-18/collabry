@@ -52,6 +52,13 @@ npm install
 npm run dev
 ```
 
+### Vercel Web Analytics
+
+The client includes Vercel's React Analytics component. In the Vercel dashboard,
+open the Collabry project, go to **Analytics**, and enable **Web Analytics**.
+Deploy the updated client and visit the site; page views will appear in the
+Analytics dashboard after traffic is collected.
+
 ### Existing MongoDB accounts
 
 The first authenticated API request links an existing MongoDB profile only if
